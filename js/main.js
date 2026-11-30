@@ -3,8 +3,8 @@
    EDIT HERE: contact details, social links and tutors.
    ========================================================= */
 const ACADEMY = {
-  phone: "+855 00 000 000",            // TODO: your phone number
-  telegram: "petitgenieacademy",       // TODO: your Telegram username (without @)
+  phone: "+855 67 677 769",
+  telegram: "philip_3303",             // enrolments arrive in this Telegram chat
   email: "hello@petitgenie.academy",   // TODO: your email
   address: "Phnom Penh, Cambodia",     // TODO: street address
   hours: "Mon–Sat · 08:00–19:00",      // TODO: opening hours
@@ -99,8 +99,8 @@ Subject: ${f.subject}
 Class type: ${f.mode}
 Contact: ${f.phone}${p ? `\nPrice: $${p}/hour` : ""}`;
     try { await navigator.clipboard.writeText(msg); } catch (_) { /* clipboard not available */ }
-    showToast(lang() === "km" ? "បានចម្លងសារ! សូមបិទភ្ជាប់ក្នុង Telegram។" : "Message copied! Paste it in Telegram.");
-    window.open(`https://t.me/${ACADEMY.telegram}`, "_blank", "noopener");
+    showToast(lang() === "km" ? "កំពុងបើក Telegram។ ចុច Send ដើម្បីបញ្ចប់។" : "Opening Telegram. Press Send to finish.");
+    window.open(`https://t.me/${ACADEMY.telegram}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
     form.reset();
     update();
   });

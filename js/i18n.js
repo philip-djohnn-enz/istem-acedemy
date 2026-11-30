@@ -133,7 +133,7 @@ const KM = {
   "form.subject": "មុខវិជ្ជា",
   "form.phone": "លេខទូរស័ព្ទ ឬ Telegram",
   "form.submit": "ផ្ញើតាម Telegram",
-  "form.hint": "ប៊ូតុងនេះចម្លងសាររបស់អ្នក ហើយបើក Telegram។ គ្រាន់តែបិទភ្ជាប់ ហើយផ្ញើ។",
+  "form.hint": "ប៊ូតុងនេះបើក Telegram ជាមួយសាររបស់អ្នករួចជាស្រេច។ គ្រាន់តែចុច Send។",
 };
 
 function setupI18n(onChange) {

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petit Génie Academy · Robotics, Cambridge &amp; Olympiad tutoring in Phnom Penh</title>
+  <meta name="description" content="Petit Génie Academy: robotics (Arduino, STM32, ESP32), Cambridge, IB, AP, IGCSE, Math Olympiad, science and chess classes for K-12 students. Group and online classes." />
+  <meta property="og:title" content="Petit Génie Academy" />
+  <meta property="og:description" content="Apprendre · Créer · Réussir. Learn. Build. Succeed." />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Kantumruy+Pro:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Animated background blobs for the glass effect -->
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="nav glass" id="top">
+    <a href="#top" class="brand">
+      <img src="assets/logo.svg" alt="" width="40" height="40" />
+      <span class="brand-text">Petit <em>Génie</em> <small>Academy</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#programmes" data-i18n="nav.programmes">Programmes</a>
+      <a href="#robotics" data-i18n="nav.robotics">Robotics</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="#tutors" data-i18n="nav.tutors">Tutors</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-btn" id="langBtn" aria-label="Switch language">ខ្មែរ</button>
+      <a href="#contact" class="btn btn-primary btn-sm" data-i18n="cta.enroll">Enroll now</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><i data-lucide="menu"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot"></span> <span data-i18n="hero.eyebrow">Phnom Penh · Group &amp; online classes</span></p>
+        <h1>
+          <span class="fr">Apprendre · Créer · Réussir</span>
+          <span data-i18n="hero.title">Where curious kids become little geniuses.</span>
+        </h1>
+        <p class="lead" data-i18n="hero.lead">Robotics with Arduino, STM32 and ESP32. Cambridge, IB, AP and IGCSE tutoring. Math Olympiad, science and chess. From Grade 1 to Grade 12.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary"><i data-lucide="send"></i> <span data-i18n="cta.trial">Book a trial class</span></a>
+          <a href="#pricing" class="btn btn-glass"><span data-i18n="cta.prices">See prices</span> <i data-lucide="arrow-right"></i></a>
+        </div>
+        <ul class="hero-stats">
+          <li class="glass"><strong>$7</strong><span data-i18n="hero.stat1">per hour, from Grade 1</span></li>
+          <li class="glass"><strong>K-12</strong><span data-i18n="hero.stat2">national &amp; international</span></li>
+          <li class="glass"><strong>3</strong><span data-i18n="hero.stat3">robot boards: Arduino, STM32, ESP32</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="glass card-float c1">
+          <i data-lucide="cpu"></i>
+          <div><strong>ESP32 · IoT</strong><small data-i18n="hero.f1">Build a smart weather station</small></div>
+        </div>
+        <div class="glass hero-card">
+          <div class="hero-card-top">
+            <span class="badge">Cambridge</span><span class="badge">IB</span><span class="badge">AP</span><span class="badge">IGCSE</span>
+          </div>
+          <svg class="robot" viewBox="0 0 200 200" aria-hidden="true">
+            <defs>
+              <linearGradient id="rg" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#a78bfa"/>
+              </linearGradient>
+            </defs>
+            <line x1="100" y1="22" x2="100" y2="44" stroke="url(#rg)" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="100" cy="18" r="8" fill="#fbbf24" class="antenna"/>
+            <rect x="48" y="44" width="104" height="80" rx="24" fill="url(#rg)" opacity=".9"/>
+            <rect x="62" y="60" width="76" height="44" rx="14" fill="#0f172a" opacity=".85"/>
+            <circle cx="84" cy="82" r="8" fill="#5eead4" class="eye"/>
+            <circle cx="116" cy="82" r="8" fill="#5eead4" class="eye"/>
+            <rect x="64" y="132" width="72" height="44" rx="14" fill="url(#rg)" opacity=".75"/>
+            <rect x="80" y="144" width="40" height="8" rx="4" fill="#0f172a" opacity=".6"/>
+            <rect x="30" y="136" width="26" height="12" rx="6" fill="#a78bfa"/>
+            <rect x="144" y="136" width="26" height="12" rx="6" fill="#7dd3fc"/>
+          </svg>
+          <p class="hero-card-caption" data-i18n="hero.caption">Code it. Wire it. Make it move.</p>
+        </div>
+        <div class="glass card-float c2">
+          <i data-lucide="trophy"></i>
+          <div><strong>Math Olympiad</strong><small data-i18n="hero.f2">Weekly problem-solving squad</small></div>
+        </div>
+        <div class="glass card-float c3">
+          <i data-lucide="crown"></i>
+          <div><strong data-i18n="hero.chess">Chess club</strong><small data-i18n="hero.f3">Online group classes</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Programmes ===== -->
+    <section id="programmes" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="prog.eyebrow">Nos programmes · Our programmes</p>
+        <h2 data-i18n="prog.title">One academy, every subject your child needs</h2>
+        <p data-i18n="prog.lead">Pick a track, or mix them. Every class is small, so tutors know each student by name.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="glass prog-card reveal">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1518314916381-77a37c2a49ae?auto=format&fit=crop&w=800&q=75" alt="Two small wheeled robots" loading="lazy" /></div>
+          <div class="icon-chip violet"><i data-lucide="bot"></i></div>
+          <h3 data-i18n="prog.robotics.t">Robotics &amp; Electronics</h3>
+          <p data-i18n="prog.robotics.d">Arduino, STM32 and ESP32. Sensors, motors, IoT and real projects students take home.</p>
+          <ul class="tags"><li>Arduino</li><li>STM32</li><li>ESP32</li><li>C/C++</li></ul>
+        </article>
+        <article class="glass prog-card reveal">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=75" alt="Student writing during a lesson" loading="lazy" /></div>
+          <div class="icon-chip blue"><i data-lucide="graduation-cap"></i></div>
+          <h3 data-i18n="prog.intl.t">International curricula</h3>
+          <p data-i18n="prog.intl.d">Cambridge Primary to A-Level, IGCSE, IB and AP. Homework help, coursework and exam preparation.</p>
+          <ul class="tags"><li>Cambridge</li><li>IGCSE</li><li>IB</li><li>AP</li><li>A-Level</li></ul>
+        </article>
+        <article class="glass prog-card reveal">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=75" alt="Teacher with a class of children" loading="lazy" /></div>
+          <div class="icon-chip teal"><i data-lucide="book-open"></i></div>
+          <h3 data-i18n="prog.national.t">National curriculum K-12</h3>
+          <p data-i18n="prog.national.d">Cambodian national programme support for every grade, with a focus on maths, science and exam years.</p>
+          <ul class="tags"><li>K-12</li><li data-i18n="tag.math">Maths</li><li data-i18n="tag.science">Science</li></ul>
+        </article>
+        <article class="glass prog-card reveal">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=75" alt="Maths equations on paper" loading="lazy" /></div>
+          <div class="icon-chip amber"><i data-lucide="trophy"></i></div>
+          <h3 data-i18n="prog.olympiad.t">Math Olympiad</h3>
+          <p data-i18n="prog.olympiad.d">Competition problem-solving, logic and proof for students who love a challenge.</p>
+          <ul class="tags"><li data-i18n="tag.logic">Logic</li><li data-i18n="tag.number">Number theory</li><li data-i18n="tag.geometry">Geometry</li></ul>
+        </article>
+        <article class="glass prog-card reveal">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1633828763399-e29f1cd3f4c1?auto=format&fit=crop&w=800&q=75" alt="Young girl in a lab coat and goggles" loading="lazy" /></div>
+          <div class="icon-chip pink"><i data-lucide="flask-conical"></i></div>
+          <h3 data-i18n="prog.science.t">Science</h3>
+          <p data-i18n="prog.science.d">Physics, chemistry and biology taught with hands-on experiments, not just textbooks.</p>
+          <ul class="tags"><li data-i18n="tag.physics">Physics</li><li data-i18n="tag.chem">Chemistry</li><li data-i18n="tag.bio">Biology</li></ul>
+        </article>
+        <article class="glass prog-card reveal">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=800&q=75" alt="Chess pieces on a board" loading="lazy" /></div>
+          <div class="icon-chip slate"><i data-lucide="crown"></i></div>
+          <h3 data-i18n="prog.chess.t">Chess</h3>
+          <p data-i18n="prog.chess.d">Online group chess classes for beginners and improving players. Strategy, patience and focus.</p>
+          <ul class="tags"><li data-i18n="tag.online">Online</li><li data-i18n="tag.beginner">Beginner</li><li data-i18n="tag.club">Club</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Cambridge ladder ===== -->
+    <section class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="ladder.eyebrow">Le parcours Cambridge · The Cambridge pathway</p>
+        <h2 data-i18n="ladder.title">From Primary to A-Level, step by step</h2>
+      </div>
+      <ol class="ladder">
+        <li class="glass reveal"><span class="step">01</span><h4>Cambridge Primary</h4><p data-i18n="ladder.y1">Years 1–6</p></li>
+        <li class="glass reveal"><span class="step">02</span><h4>Lower Secondary</h4><p data-i18n="ladder.y2">Years 7–9</p></li>
+        <li class="glass reveal"><span class="step">03</span><h4>IGCSE</h4><p data-i18n="ladder.y3">Years 10–11</p></li>
+        <li class="glass reveal"><span class="step">04</span><h4>A-Level</h4><p data-i18n="ladder.y4">Years 12–13</p></li>
+      </ol>
+    </section>
+
+    <!-- ===== Robotics ===== -->
+    <section id="robotics" class="section">
+      <div class="robotics glass reveal">
+        <div class="robotics-copy">
+          <p class="eyebrow" data-i18n="rob.eyebrow">L'Atelier Robotique · Robotics Lab</p>
+          <h2 data-i18n="rob.title">Real boards. Real code. Real robots.</h2>
+          <p data-i18n="rob.lead">Students start with blinking LEDs and finish with robots that see, move and talk to the internet.</p>
+          <div class="boards">
+            <div class="board glass">
+              <h4>Arduino</h4>
+              <p data-i18n="rob.b1">First circuits, sensors, motors and line-following robots.</p>
+              <span class="level" data-i18n="rob.l1">Beginner · G4+</span>
+            </div>
+            <div class="board glass">
+              <h4>ESP32</h4>
+              <p data-i18n="rob.b2">Wi-Fi and Bluetooth projects: smart home, weather station, app control.</p>
+              <span class="level" data-i18n="rob.l2">Intermediate · G7+</span>
+            </div>
+            <div class="board glass">
+              <h4>STM32</h4>
+              <p data-i18n="rob.b3">Professional microcontrollers, timers, interrupts and competition robots.</p>
+              <span class="level" data-i18n="rob.l3">Advanced · G9+</span>
+            </div>
+          </div>
+        </div>
+        <div class="rob-side">
+          <img class="rob-photo" src="https://images.unsplash.com/photo-1553406830-ef2513450d76?auto=format&fit=crop&w=900&q=75" alt="Arduino microcontroller board" loading="lazy" />
+          <pre class="code glass" aria-label="Example Arduino code"><code><span class="c">// Petit Génie · Lesson 1</span>
+<span class="k">void</span> <span class="f">setup</span>() {
+  <span class="f">pinMode</span>(<span class="n">13</span>, OUTPUT);
+}
+
+<span class="k">void</span> <span class="f">loop</span>() {
+  <span class="f">digitalWrite</span>(<span class="n">13</span>, HIGH);
+  <span class="f">delay</span>(<span class="n">500</span>);
+  <span class="f">digitalWrite</span>(<span class="n">13</span>, LOW);
+  <span class="f">delay</span>(<span class="n">500</span>);
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="gal.eyebrow">La vie à l'Académie · Academy life</p>
+        <h2 data-i18n="gal.title">Hands-on, every class</h2>
+      </div>
+      <div class="gallery">
+        <figure class="glass reveal g-tall"><img src="https://images.unsplash.com/photo-1603732551658-5fabbafa84eb?auto=format&fit=crop&w=900&q=75" alt="Arduino board with wires" loading="lazy" /><figcaption>Arduino</figcaption></figure>
+        <figure class="glass reveal"><img src="https://images.unsplash.com/photo-1758685734153-132c8620c1bd?auto=format&fit=crop&w=800&q=75" alt="Children in lab coats doing a science experiment" loading="lazy" /><figcaption data-i18n="gal.c2">Science lab</figcaption></figure>
+        <figure class="glass reveal"><img src="https://images.unsplash.com/photo-1495654794940-1c0cd2aeedc1?auto=format&fit=crop&w=800&q=75" alt="Boy learning on a tablet" loading="lazy" /><figcaption data-i18n="gal.c3">Online classes</figcaption></figure>
+        <figure class="glass reveal g-wide"><img src="https://images.unsplash.com/photo-1761208662734-fb46f1398551?auto=format&fit=crop&w=1200&q=75" alt="Teacher helping children at classroom tables" loading="lazy" /><figcaption data-i18n="gal.c4">Small group classes</figcaption></figure>
+        <figure class="glass reveal"><img src="https://images.unsplash.com/photo-1743677077216-00a458eff9e0?auto=format&fit=crop&w=800&q=75" alt="Children gathered around a large robot" loading="lazy" /><figcaption data-i18n="gal.c6">Robotics club</figcaption></figure>
+        <figure class="glass reveal"><img src="https://images.unsplash.com/photo-1586165368502-1bad197a6461?auto=format&fit=crop&w=800&q=75" alt="Two chess knights facing each other" loading="lazy" /><figcaption data-i18n="gal.c5">Chess club</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== Pricing ===== -->
+    <section id="pricing" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="price.eyebrow">Tarifs · Pricing</p>
+        <h2 data-i18n="price.title">Simple hourly prices</h2>
+        <p data-i18n="price.lead">Pay by the hour. No registration fee to try your first class.</p>
+      </div>
+      <div class="price-grid">
+        <article class="glass price-card reveal">
+          <p class="price-tier" data-i18n="price.t1">Petits · Grades 1–4</p>
+          <p class="price"><span class="cur">$</span>7<span class="per" data-i18n="price.per">/ hour</span></p>
+          <ul>
+            <li><i data-lucide="check"></i><span data-i18n="price.f1a">Maths, English &amp; science basics</span></li>
+            <li><i data-lucide="check"></i><span data-i18n="price.f1b">Cambridge Primary support</span></li>
+            <li><i data-lucide="check"></i><span data-i18n="price.f1c">Fun intro to robotics &amp; chess</span></li>
+          </ul>
+          <a href="#contact" class="btn btn-glass" data-i18n="price.cta">Book a trial</a>
+        </article>
+        <article class="glass price-card featured reveal">
+          <span class="ribbon" data-i18n="price.popular">Most popular</span>
+          <p class="price-tier" data-i18n="price.t2">Juniors · Grades 5–7</p>
+          <p class="price"><span class="cur">$</span>8<span class="per" data-i18n="price.per">/ hour</span></p>
+          <ul>
+            <li><i data-lucide="check"></i><span data-i18n="price.f2a">Lower Secondary &amp; national curriculum</span></li>
+            <li><i data-lucide="check"></i><span data-i18n="price.f2b">Math Olympiad foundations</span></li>
+            <li><i data-lucide="check"></i><span data-i18n="price.f2c">Arduino robotics projects</span></li>
+          </ul>
+          <a href="#contact" class="btn btn-primary" data-i18n="price.cta">Book a trial</a>
+        </article>
+        <article class="glass price-card reveal">
+          <p class="price-tier" data-i18n="price.t3">Seniors · Grades 8–12</p>
+          <p class="price"><span class="cur">$</span>10<span class="per" data-i18n="price.per">/ hour</span></p>
+          <ul>
+            <li><i data-lucide="check"></i><span data-i18n="price.f3a">IGCSE, IB, AP &amp; A-Level prep</span></li>
+            <li><i data-lucide="check"></i><span data-i18n="price.f3b">Physics, chemistry, biology</span></li>
+            <li><i data-lucide="check"></i><span data-i18n="price.f3c">ESP32 &amp; STM32 advanced robotics</span></li>
+          </ul>
+          <a href="#contact" class="btn btn-glass" data-i18n="price.cta">Book a trial</a>
+        </article>
+      </div>
+      <p class="note reveal" data-i18n="price.note">Prices are per student per hour in US dollars. Ask us about group and sibling rates.</p>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="how.eyebrow">Comment ça marche · How it works</p>
+        <h2 data-i18n="how.title">Start in three steps</h2>
+      </div>
+      <div class="steps">
+        <div class="glass step-card reveal"><span class="num">1</span><h4 data-i18n="how.s1t">Message us</h4><p data-i18n="how.s1d">Tell us your child's grade and subject on Telegram or the form below.</p></div>
+        <div class="glass step-card reveal"><span class="num">2</span><h4 data-i18n="how.s2t">Trial class</h4><p data-i18n="how.s2d">We check their level and match them with the right tutor and group.</p></div>
+        <div class="glass step-card reveal"><span class="num">3</span><h4 data-i18n="how.s3t">Learn &amp; grow</h4><p data-i18n="how.s3d">Group or online classes every week, with progress updates for parents.</p></div>
+      </div>
+    </section>
+
+    <!-- ===== Tutors ===== -->
+    <section id="tutors" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="tutor.eyebrow">Nos tuteurs · Our tutors</p>
+        <h2 data-i18n="tutor.title">Meet the team</h2>
+        <p data-i18n="tutor.lead">Experienced teachers in robotics, international curricula, Olympiad maths and chess.</p>
+      </div>
+      <!-- Edit tutors in js/main.js (TUTORS list) -->
+      <div class="tutor-grid" id="tutorGrid"></div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 data-i18n="faq.title">Questions parents ask</h2>
+      </div>
+      <div class="faq">
+        <details class="glass reveal"><summary data-i18n="faq.q1">Do you teach online or in person?</summary><p data-i18n="faq.a1">Both. We run group classes, and most subjects, including chess, are also available online.</p></details>
+        <details class="glass reveal"><summary data-i18n="faq.q2">What does my child need for robotics?</summary><p data-i18n="faq.a2">Nothing to start. We provide boards and parts in class. Students who want to build at home can buy a kit through us.</p></details>
+        <details class="glass reveal"><summary data-i18n="faq.q3">Which language are classes taught in?</summary><p data-i18n="faq.a3">English and Khmer. International curriculum classes are taught in English.</p></details>
+        <details class="glass reveal"><summary data-i18n="faq.q4">How do I pay?</summary><p data-i18n="faq.a4">Pay by the hour at the prices above. Message us for monthly packages.</p></details>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section">
+      <div class="contact glass reveal">
+        <div class="contact-info">
+          <p class="eyebrow" data-i18n="contact.eyebrow">Contactez-nous · Contact us</p>
+          <h2 data-i18n="contact.title">Book your free trial class</h2>
+          <p data-i18n="contact.lead">Send us your child's grade and subject. We reply on Telegram the same day.</p>
+          <ul class="contact-list">
+            <li><i data-lucide="send"></i><a id="tgLink" href="#" target="_blank" rel="noopener">Telegram</a></li>
+            <li><i data-lucide="phone"></i><a id="phoneLink" href="#"></a></li>
+            <li><i data-lucide="mail"></i><a id="emailLink" href="#"></a></li>
+            <li><i data-lucide="map-pin"></i><span id="addressText"></span></li>
+            <li><i data-lucide="clock"></i><span id="hoursText"></span></li>
+          </ul>
+          <div class="socials">
+            <a id="fbLink" href="#" target="_blank" rel="noopener" aria-label="Facebook" class="glass"><i data-lucide="facebook"></i></a>
+            <a id="ttLink" href="#" target="_blank" rel="noopener" aria-label="TikTok" class="glass"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 3.37-2.48V9.66a5.73 5.73 0 0 0-.77-.05A5.68 5.68 0 0 0 4.2 15.3 5.68 5.68 0 0 0 9.86 21a5.68 5.68 0 0 0 5.68-5.68V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.3 4.3 0 0 1-3.24-1.48Z"/></svg></a>
+          </div>
+        </div>
+
+        <form class="form" id="enrollForm">
+          <label><span data-i18n="form.parent">Parent's name</span><input name="parent" required /></label>
+          <label><span data-i18n="form.student">Student's name</span><input name="student" required /></label>
+          <div class="row">
+            <label><span data-i18n="form.grade">Grade</span>
+              <select name="grade" required>
+                <option value="">—</option>
+                <option>G1</option><option>G2</option><option>G3</option><option>G4</option>
+                <option>G5</option><option>G6</option><option>G7</option><option>G8</option>
+                <option>G9</option><option>G10</option><option>G11</option><option>G12</option>
+              </select>
+            </label>
+            <label><span data-i18n="form.mode">Class type</span>
+              <select name="mode">
+                <option data-i18n="form.group">Group class</option>
+                <option data-i18n="form.online">Online class</option>
+              </select>
+            </label>
+          </div>
+          <label><span data-i18n="form.subject">Subject</span>
+            <select name="subject" required>
+              <option value="">—</option>
+              <option>Robotics (Arduino / STM32 / ESP32)</option>
+              <option>Cambridge / IGCSE / A-Level</option>
+              <option>IB</option>
+              <option>AP</option>
+              <option>National curriculum K-12</option>
+              <option>Math Olympiad</option>
+              <option>Science</option>
+              <option>Chess (online)</option>
+            </select>
+          </label>
+          <label><span data-i18n="form.phone">Phone or Telegram</span><input name="phone" required /></label>
+          <p class="est" id="priceEstimate"></p>
+          <button class="btn btn-primary" type="submit"><i data-lucide="send"></i> <span data-i18n="form.submit">Send on Telegram</span></button>
+          <p class="form-hint" data-i18n="form.hint">This copies your message and opens our Telegram chat. Just paste and send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="glass footer-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.svg" alt="" width="32" height="32" />
+        <span class="brand-text">Petit <em>Génie</em> <small>Academy</small></span>
+      </a>
+      <p class="fr">Apprendre · Créer · Réussir</p>
+      <p class="copy">Photos: <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a> · © <span id="year"></span> Petit Génie Academy</p>
+    </div>
+  </footer>
+
+  <div class="toast glass" id="toast" role="status"></div>
+
+  <!-- Open source: Lucide icons (ISC licence) -->
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

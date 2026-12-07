@@ -4,7 +4,8 @@
    ========================================================= */
 const ACADEMY = {
   name: "iSTEM Academy",
-  telegram: "philip_3303",             // enrolments arrive in this Telegram chat
+  phone: "+855 71 511 5979",
+  telegram: "istemacedemy",            // enrolments arrive in this Telegram chat
   email: "hello@istem.academy",        // TODO: your email
   address: "Phnom Penh, Cambodia",     // TODO: street address
   hours: "Mon–Sun · 08:00–22:00", hoursKm: "ច័ន្ទ–អាទិត្យ · 08:00–22:00",
@@ -38,6 +39,10 @@ function showToast(msg) {
 function fillContact() {
   $("#tgLink").href = `https://t.me/${ACADEMY.telegram}`;
   $("#tgLink").textContent = `@${ACADEMY.telegram}`;
+  $("#phoneLink").href = `tel:${ACADEMY.phone.replace(/\s/g, "")}`;
+  $("#phoneLink").textContent = ACADEMY.phone;
+  document.querySelectorAll(".footerPhone").forEach(a => { a.href = `tel:${ACADEMY.phone.replace(/\s/g, "")}`; a.textContent = ACADEMY.phone; });
+  document.querySelectorAll(".footerTg").forEach(a => { a.href = `https://t.me/${ACADEMY.telegram}`; a.textContent = `@${ACADEMY.telegram}`; });
   $("#emailLink").href = `mailto:${ACADEMY.email}`;
   $("#emailLink").textContent = ACADEMY.email;
   $("#addressText").textContent = ACADEMY.address;

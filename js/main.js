@@ -15,11 +15,11 @@ const ACADEMY = {
 
 // Price in US$ per hour, per subject, for private 1-to-1 and group classes
 const PRICES = [
-  { programmes: ["IGCSE", "GCSE", "O Level"], group: 15, private: 30 },
-  { programmes: ["AS Level"],                 group: 18, private: 35 },
-  { programmes: ["A Level"],                  group: 22, private: 40 },
-  { programmes: ["AP"],                       group: 22, private: 40 },
-  { programmes: ["IB"],                       group: 25, private: 48 },
+  { programmes: ["IGCSE", "GCSE", "O Level"], private: 15, group: 30 },
+  { programmes: ["AS Level"],                 private: 18, group: 35 },
+  { programmes: ["A Level"],                  private: 22, group: 40 },
+  { programmes: ["AP"],                       private: 22, group: 40 },
+  { programmes: ["IB"],                       private: 25, group: 48 },
 ];
 const priceFor = p => PRICES.find(r => r.programmes.includes(p));
 

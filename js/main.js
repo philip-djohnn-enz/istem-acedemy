@@ -4,7 +4,6 @@
    ========================================================= */
 const ACADEMY = {
   name: "iSTEM Academy",
-  phone: "+855 67 677 769",
   telegram: "philip_3303",             // enrolments arrive in this Telegram chat
   email: "hello@istem.academy",        // TODO: your email
   address: "Phnom Penh, Cambodia",     // TODO: street address

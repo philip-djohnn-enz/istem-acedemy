@@ -10,7 +10,6 @@ Double-click `index.html`. No build step and no install needed.
 ## Edit your details
 Open `js/main.js` and change the top of the file:
 - `ACADEMY`: phone, Telegram username, email, address, hours, Facebook and TikTok links
-- `PRICES`: US$ per hour, per subject, for private 1-to-1 and group classes
 
 Khmer translations are in `js/i18n.js`. Please have a native speaker check them.
 
@@ -28,7 +27,7 @@ Khmer translations are in `js/i18n.js`. Please have a native speaker check them.
 ```
 index.html            page content (English)
 css/style.css         light glass theme in the brand colours
-js/main.js            contact details, prices, tutors, enrolment form
+js/main.js            contact details, opening hours, enrolment form
 js/i18n.js            English / Khmer switch
 assets/logo.png       logo (navy, transparent)
 assets/logo-white.png logo (white, for dark backgrounds)

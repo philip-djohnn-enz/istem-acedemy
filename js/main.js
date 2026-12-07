@@ -1,6 +1,6 @@
 /* =========================================================
    iSTEM Academy · main script
-   EDIT HERE: contact details, prices and social links.
+   EDIT HERE: contact details, opening hours and social links.
    ========================================================= */
 const ACADEMY = {
   name: "iSTEM Academy",
@@ -13,15 +13,6 @@ const ACADEMY = {
   tiktok: "https://tiktok.com/",       // TODO: TikTok link
 };
 
-// Price in US$ per hour, per subject, for private 1-to-1 and group classes
-const PRICES = [
-  { programmes: ["IGCSE", "GCSE", "O Level"], private: 15, group: 30 },
-  { programmes: ["AS Level"],                 private: 17, group: 35 },
-  { programmes: ["A Level"],                  private: 18, group: 40 },
-  { programmes: ["AP"],                       private: 18, group: 40 },
-  { programmes: ["IB"],                       private: 20, group: 42 },
-];
-const priceFor = p => PRICES.find(r => r.programmes.includes(p));
 
 /* ---------- Helpers ---------- */
 const $ = (s, el = document) => el.querySelector(s);
@@ -50,35 +41,17 @@ function fillContact() {
   $("#ttLink").href = ACADEMY.tiktok;
 }
 
-/* ---------- Prices ---------- */
-function renderPrices() {
-  const per = lang() === "km" ? "/ម៉ោង" : "/hr";
+/* ---------- Opening hours (English / Khmer) ---------- */
+function renderHours() {
   document.querySelectorAll("#hoursText, .hoursText").forEach(el => el.textContent = lang() === "km" ? ACADEMY.hoursKm : ACADEMY.hours);
-  $("#priceRows").innerHTML = PRICES.map(r => `<div class="pt-row">
-      <span class="pt-prog">${r.programmes.map(p => `<b>${p}</b>`).join("")}</span>
-      <span class="pt-price">$${r.private}<small>${per}</small></span>
-      <span class="pt-price">$${r.group}<small>${per}</small></span>
-    </div>`).join("");
 }
 
 /* ---------- Enrolment form → Telegram ---------- */
 function setupForm() {
   const form = $("#enrollForm");
-  const est = $("#priceEstimate");
-  const update = () => {
-    const r = priceFor(form.programme.value);
-    if (!r) { est.textContent = ""; return; }
-    const v = r[form.mode.value] ?? r.private;
-    est.textContent = lang() === "km" ? `តម្លៃ៖ $${v} ក្នុងមួយម៉ោង ក្នុងមួយមុខវិជ្ជា · ថ្នាក់សាកល្បងដំបូងឥតគិតថ្លៃ` : `Price: $${v} per hour, per subject · first trial class free`;
-  };
-  form.programme.addEventListener("change", update);
-  form.mode.addEventListener("change", update);
-  document.addEventListener("langchange", update);
-
   form.addEventListener("submit", e => {
     e.preventDefault();
     const f = Object.fromEntries(new FormData(form));
-    const r = priceFor(f.programme);
     const modeText = form.mode.options[form.mode.selectedIndex].dataset.en || form.mode.options[form.mode.selectedIndex].text;
     const whereText = form.where.options[form.where.selectedIndex].dataset.en || form.where.options[form.where.selectedIndex].text;
     const msg =
@@ -87,12 +60,11 @@ Student: ${f.student}${f.parent ? `\nParent: ${f.parent}` : ""}
 Programme: ${f.programme}
 Grade: ${f.grade}
 Subject(s): ${f.subject}
-Class type: ${modeText} (${whereText})${r ? `\nPrice: $${r[f.mode] ?? r.private}/hour per subject` : ""}
+Class type: ${modeText} (${whereText})
 Contact: ${f.phone}`;
     showToast(lang() === "km" ? "កំពុងបើក Telegram។ ចុច Send ដើម្បីបញ្ចប់។" : "Opening Telegram. Press Send to finish.");
     window.open(`https://t.me/${ACADEMY.telegram}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
     form.reset();
-    update();
   });
 }
 
@@ -123,10 +95,10 @@ function setupReveal() {
 document.addEventListener("DOMContentLoaded", () => {
   $("#year").textContent = new Date().getFullYear();
   fillContact();
-  renderPrices();
+  renderHours();
   setupForm();
   setupMenu();
-  setupI18n(renderPrices);
+  setupI18n(renderHours);
   setupReveal();
   if (window.lucide) lucide.createIcons();
 });

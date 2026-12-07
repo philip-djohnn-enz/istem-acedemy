@@ -8,7 +8,7 @@ const ACADEMY = {
   telegram: "philip_3303",             // enrolments arrive in this Telegram chat
   email: "hello@istem.academy",        // TODO: your email
   address: "Phnom Penh, Cambodia",     // TODO: street address
-  hours: "Mon–Sat · 08:00–19:00",      // TODO: opening hours
+  hours: "Mon–Sun · 08:00–22:00",      // TODO: opening hours
   facebook: "https://facebook.com/",   // TODO: Facebook page link
   tiktok: "https://tiktok.com/",       // TODO: TikTok link
 };
@@ -16,10 +16,10 @@ const ACADEMY = {
 // Price in US$ per hour, per subject, for private 1-to-1 and group classes
 const PRICES = [
   { programmes: ["IGCSE", "GCSE", "O Level"], private: 15, group: 30 },
-  { programmes: ["AS Level"],                 private: 18, group: 35 },
-  { programmes: ["A Level"],                  private: 22, group: 40 },
-  { programmes: ["AP"],                       private: 22, group: 40 },
-  { programmes: ["IB"],                       private: 25, group: 48 },
+  { programmes: ["AS Level"],                 private: 17, group: 35 },
+  { programmes: ["A Level"],                  private: 18, group: 40 },
+  { programmes: ["AP"],                       private: 18, group: 40 },
+  { programmes: ["IB"],                       private: 20, group: 42 },
 ];
 const priceFor = p => PRICES.find(r => r.programmes.includes(p));
 

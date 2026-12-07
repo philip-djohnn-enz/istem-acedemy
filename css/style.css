@@ -229,8 +229,9 @@ html[lang="km"] .hero h1 { line-height: 1.35; letter-spacing: 0; }
 .copy a { text-decoration: underline; }
 
 /* ---------- Toast ---------- */
-.toast { position: fixed; bottom: 24px; left: 50%; transform: translate(-50%, 160%); padding: .9rem 1.3rem; border-radius: 999px; font-weight: 700; background: var(--navy-dark); color: var(--white); box-shadow: 0 10px 30px rgba(18,38,63,.3); transition: transform .35s; z-index: 100; }
-.toast.show { transform: translate(-50%, 0); }
+.toast { position: fixed; bottom: 24px; left: 50%; transform: translate(-50%, 160%); padding: .9rem 1.3rem; border-radius: 999px; font-weight: 700; background: var(--navy-dark); color: var(--white); box-shadow: 0 10px 30px rgba(18,38,63,.3); transition: transform .35s, opacity .35s; z-index: 100; opacity: 0; visibility: hidden; }
+.toast:empty { display: none; }
+.toast.show { transform: translate(-50%, 0); opacity: 1; visibility: visible; }
 
 /* ---------- Reveal ---------- */
 .reveal { opacity: 0; translate: 0 24px; transition: opacity .7s ease, translate .7s ease; }

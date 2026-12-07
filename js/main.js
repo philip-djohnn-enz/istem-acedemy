@@ -7,7 +7,7 @@ const ACADEMY = {
   telegram: "philip_3303",             // enrolments arrive in this Telegram chat
   email: "hello@istem.academy",        // TODO: your email
   address: "Phnom Penh, Cambodia",     // TODO: street address
-  hours: "Mon–Sun · 08:00–22:00",      // TODO: opening hours
+  hours: "Mon–Sun · 08:00–22:00", hoursKm: "ច័ន្ទ–អាទិត្យ · 08:00–22:00",
   facebook: "https://facebook.com/",   // TODO: Facebook page link
   tiktok: "https://tiktok.com/",       // TODO: TikTok link
 };
@@ -38,12 +38,9 @@ function showToast(msg) {
 function fillContact() {
   $("#tgLink").href = `https://t.me/${ACADEMY.telegram}`;
   $("#tgLink").textContent = `@${ACADEMY.telegram}`;
-  $("#phoneLink").href = `tel:${ACADEMY.phone.replace(/\s/g, "")}`;
-  $("#phoneLink").textContent = ACADEMY.phone;
   $("#emailLink").href = `mailto:${ACADEMY.email}`;
   $("#emailLink").textContent = ACADEMY.email;
   $("#addressText").textContent = ACADEMY.address;
-  $("#hoursText").textContent = ACADEMY.hours;
   $("#fbLink").href = ACADEMY.facebook;
   $("#ttLink").href = ACADEMY.tiktok;
 }
@@ -51,6 +48,7 @@ function fillContact() {
 /* ---------- Prices ---------- */
 function renderPrices() {
   const per = lang() === "km" ? "/ម៉ោង" : "/hr";
+  document.querySelectorAll("#hoursText, .hoursText").forEach(el => el.textContent = lang() === "km" ? ACADEMY.hoursKm : ACADEMY.hours);
   $("#priceRows").innerHTML = PRICES.map(r => `<div class="pt-row">
       <span class="pt-prog">${r.programmes.map(p => `<b>${p}</b>`).join("")}</span>
       <span class="pt-price">$${r.private}<small>${per}</small></span>

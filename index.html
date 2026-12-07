@@ -30,7 +30,6 @@
       <a href="#programmes" data-i18n="nav.programmes">Programmes</a>
       <a href="#pathway" data-i18n="nav.pathway">Pathways</a>
       <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
-      <a href="#tutors" data-i18n="nav.tutors">Tutors</a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
@@ -196,14 +195,14 @@
       <div class="section-head reveal">
         <p class="eyebrow" data-i18n="price.eyebrow">Pricing</p>
         <h2 data-i18n="price.title">Clear prices for every programme</h2>
-        <p data-i18n="price.lead">US dollars per hour, per subject. Choose a small group class or private 1-to-1 tutoring.</p>
+        <p data-i18n="price.lead">US dollars per hour, per subject. Choose private 1-to-1 tutoring or a small group class.</p>
       </div>
       <!-- Edit prices in js/main.js (PRICES list) -->
       <div class="price-table glass reveal">
         <div class="pt-row pt-head">
           <span data-i18n="price.col.prog">Programme</span>
-          <span><i data-lucide="users"></i> <span data-i18n="price.col.group">Group class</span></span>
           <span><i data-lucide="user"></i> <span data-i18n="price.col.private">Private 1-to-1</span></span>
+          <span><i data-lucide="users"></i> <span data-i18n="price.col.group">Group class</span></span>
         </div>
         <div id="priceRows"></div>
       </div>
@@ -212,17 +211,6 @@
         <div class="perk glass reveal"><span class="fc-icon green"><i data-lucide="percent"></i></span><div><strong data-i18n="price.pack.t">10% off monthly packages</strong><p data-i18n="price.pack.d">Book a monthly package of 8 sessions and save 10%.</p></div></div>
       </div>
       <div class="price-cta reveal"><a href="#contact" class="btn btn-primary" data-i18n="price.cta">Book your free trial class</a></div>
-    </section>
-
-    <!-- ===== Tutors ===== -->
-    <section id="tutors" class="section">
-      <div class="section-head reveal">
-        <p class="eyebrow" data-i18n="tutor.eyebrow">Our tutors</p>
-        <h2 data-i18n="tutor.title">Meet the team</h2>
-        <p data-i18n="tutor.lead">Experienced teachers of British, IB and American curricula.</p>
-      </div>
-      <!-- Edit tutors in js/main.js (TUTORS list) -->
-      <div class="tutor-grid" id="tutorGrid"></div>
     </section>
 
     <!-- ===== FAQ ===== -->
@@ -284,8 +272,8 @@
             <label><span data-i18n="form.subject">Subject(s)</span><input name="subject" placeholder="e.g. Maths, Physics" required /></label>
             <label><span data-i18n="form.mode">Class type</span>
               <select name="mode">
-                <option value="group" data-i18n="form.group">Group class</option>
                 <option value="private" data-i18n="form.private">Private 1-to-1</option>
+                <option value="group" data-i18n="form.group">Group class</option>
               </select>
             </label>
           </div>

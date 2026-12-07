@@ -2,7 +2,7 @@
 
 International exam tutoring in Cambodia: GCSE, IGCSE, O Level, AS Level, A Level, IB and AP.
 
-Live: https://philip-djohnn-enz.github.io/petit-genie-academy/ and https://petit-genie-academy.vercel.app
+Live: https://philip-djohnn-enz.github.io/istem-acedemy/ and https://petit-genie-academy.vercel.app
 
 ## Open it
 Double-click `index.html`. No build step and no install needed.
@@ -10,8 +10,7 @@ Double-click `index.html`. No build step and no install needed.
 ## Edit your details
 Open `js/main.js` and change the top of the file:
 - `ACADEMY`: phone, Telegram username, email, address, hours, Facebook and TikTok links
-- `PRICES`: US$ per hour, per subject, for group and private 1-to-1 classes
-- `TUTORS`: names, subjects, bios and photos (put photos in `assets/tutors/`)
+- `PRICES`: US$ per hour, per subject, for private 1-to-1 and group classes
 
 Khmer translations are in `js/i18n.js`. Please have a native speaker check them.
 

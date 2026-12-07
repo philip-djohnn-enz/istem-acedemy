@@ -1,8 +1,8 @@
-# Petit Génie Academy · website
+# iSTEM Academy · website
 
-*Apprendre · Créer · Réussir* (Learn · Build · Succeed)
+International exam tutoring in Cambodia: GCSE, IGCSE, O Level, AS Level, A Level, IB and AP.
 
-A one-page, glass-style website for a Phnom Penh academy teaching robotics (Arduino, STM32, ESP32), Cambridge / IB / AP / IGCSE, the national K-12 curriculum, Math Olympiad, science and online chess.
+Live: https://philip-djohnn-enz.github.io/petit-genie-academy/ and https://petit-genie-academy.vercel.app
 
 ## Open it
 Double-click `index.html`. No build step and no install needed.
@@ -10,24 +10,33 @@ Double-click `index.html`. No build step and no install needed.
 ## Edit your details
 Open `js/main.js` and change the top of the file:
 - `ACADEMY`: phone, Telegram username, email, address, hours, Facebook and TikTok links
-- `PRICES`: price per hour by grade (G1–4 $7, G5–7 $8, G8–12 $10)
-- `TUTORS`: names, roles, bios and photos (put photos in `assets/tutors/`)
+- `PRICES`: US$ per hour, per subject, for group and private 1-to-1 classes
+- `TUTORS`: names, subjects, bios and photos (put photos in `assets/tutors/`)
 
 Khmer translations are in `js/i18n.js`. Please have a native speaker check them.
 
+## Brand colours
+| Name | Hex |
+| --- | --- |
+| Primary navy | `#1E3A5F` |
+| Dark navy | `#12263F` |
+| Accent green | `#3BAA6E` |
+| Highlight gold | `#F2A93B` |
+| Light background | `#F4F7FB` |
+| White | `#FFFFFF` |
+
 ## Files
 ```
-index.html        page content (English)
-css/style.css     glass UI theme
-js/main.js        contact details, prices, tutors, form
-js/i18n.js        English / Khmer switch
-assets/logo.svg   logo
+index.html            page content (English)
+css/style.css         light glass theme in the brand colours
+js/main.js            contact details, prices, tutors, enrolment form
+js/i18n.js            English / Khmer switch
+assets/logo.png       logo (navy, transparent)
+assets/logo-white.png logo (white, for dark backgrounds)
+assets/favicon.png    browser tab icon
 ```
 
 ## Open-source and free resources used
 - [Lucide](https://lucide.dev) icons (ISC licence)
-- [Google Fonts](https://fonts.google.com): Playfair Display, Plus Jakarta Sans, Kantumruy Pro (SIL Open Font Licence)
-- Photos from [Unsplash](https://unsplash.com/license) (free to use). Replace them with photos of your own classes when you have them.
-
-## Publish
-Any static host works: GitHub Pages, Netlify or Cloudflare Pages. Upload the folder as it is.
+- [Google Fonts](https://fonts.google.com): Plus Jakarta Sans, Kantumruy Pro (SIL Open Font Licence)
+- Photos from [Unsplash](https://unsplash.com/license). Replace them with photos of your own classes when you have them.

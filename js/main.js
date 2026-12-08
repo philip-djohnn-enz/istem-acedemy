@@ -91,6 +91,39 @@ function setupReveal() {
   document.querySelectorAll(".reveal:not(.in)").forEach(el => io.observe(el));
 }
 
+/* ---------- Floating booking button ---------- */
+function setupFab() {
+  const fab = $("#fab"), btn = $("#fabBtn"), menu = $("#fabMenu");
+  const tgText = () => lang() === "km" ? "សួស្តី iSTEM Academy! ខ្ញុំចង់កក់ថ្នាក់សាកល្បងឥតគិតថ្លៃ។" : "Hello iSTEM Academy! I'd like to book a free trial class.";
+  const setOpen = open => {
+    fab.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", open);
+    menu.setAttribute("aria-hidden", !open);
+  };
+  const refresh = () => { $("#fabTg").href = `https://t.me/${ACADEMY.telegram}?text=${encodeURIComponent(tgText())}`; };
+  $(".fabTgName").textContent = `@${ACADEMY.telegram}`;
+  $(".fabPhone").textContent = ACADEMY.phone;
+  $("#fabCall").href = `tel:${ACADEMY.phone.replace(/\s/g, "")}`;
+  refresh();
+  document.addEventListener("langchange", refresh);
+
+  btn.addEventListener("click", e => { e.stopPropagation(); setOpen(!fab.classList.contains("open")); });
+  document.addEventListener("click", e => { if (!fab.contains(e.target)) setOpen(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") setOpen(false); });
+  menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setOpen(false)));
+  $("#fabForm").addEventListener("click", e => {
+    e.preventDefault();
+    $("#enrollForm").scrollIntoView({ behavior: "smooth", block: "center" });
+    setTimeout(() => $("#enrollForm [name=student]").focus({ preventScroll: true }), 600);
+  });
+
+  // Hide the button while the booking form itself is on screen
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([en]) => { fab.classList.toggle("hide", en.isIntersecting); if (en.isIntersecting) setOpen(false); },
+      { threshold: 0.25 }).observe($("#enrollForm"));
+  }
+}
+
 /* ---------- Init ---------- */
 document.addEventListener("DOMContentLoaded", () => {
   $("#year").textContent = new Date().getFullYear();
@@ -100,5 +133,6 @@ document.addEventListener("DOMContentLoaded", () => {
   setupMenu();
   setupI18n(renderHours);
   setupReveal();
+  setupFab();
   if (window.lucide) lucide.createIcons();
 });

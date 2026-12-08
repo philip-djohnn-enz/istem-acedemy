@@ -399,6 +399,19 @@
     </div>
   </footer>
 
+  <!-- ===== Floating booking button ===== -->
+  <div class="fab" id="fab">
+    <div class="fab-menu" id="fabMenu" role="menu" aria-hidden="true">
+      <a href="#contact" class="fab-item" id="fabForm" role="menuitem"><span class="fab-ic green"><i data-lucide="clipboard-list"></i></span><span><strong data-i18n="fab.form.t">Booking form</strong><small data-i18n="fab.form.d">1 minute · free trial class</small></span></a>
+      <a href="#" class="fab-item" id="fabTg" target="_blank" rel="noopener" role="menuitem"><span class="fab-ic tg"><i data-lucide="send"></i></span><span><strong data-i18n="fab.tg.t">Chat on Telegram</strong><small class="fabTgName"></small></span></a>
+      <a href="#" class="fab-item" id="fabCall" role="menuitem"><span class="fab-ic gold"><i data-lucide="phone"></i></span><span><strong data-i18n="fab.call.t">Call us</strong><small class="fabPhone"></small></span></a>
+    </div>
+    <button class="fab-btn" id="fabBtn" aria-expanded="false" aria-controls="fabMenu">
+      <i data-lucide="calendar-check" class="fab-open-ic"></i><i data-lucide="x" class="fab-close-ic"></i>
+      <span data-i18n="fab.btn">Book a free trial</span>
+    </button>
+  </div>
+
   <div class="toast" id="toast" role="status"></div>
 
   <!-- Open source: Lucide icons (ISC licence) -->

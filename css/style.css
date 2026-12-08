@@ -326,3 +326,29 @@ html[lang="km"] .hero h1 { line-height: 1.35; letter-spacing: 0; }
 @media (max-width: 1080px) { .medals { grid-template-columns: 1fr; } }
 @media (max-width: 860px) { .sci-grid { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .medal-steps { grid-template-columns: 1fr; } .medals { padding: 1.6rem; } .medal img { width: 80px; } .m-gold img { width: 104px; } }
+
+/* ---------- Floating booking button ---------- */
+.fab { position: fixed; right: 20px; bottom: 20px; z-index: 90; display: flex; flex-direction: column; align-items: flex-end; gap: .7rem; transition: transform .3s, opacity .3s; }
+.fab.hide { transform: translateY(140%); opacity: 0; pointer-events: none; }
+.fab-btn { display: inline-flex; align-items: center; gap: .55rem; border: 0; cursor: pointer; font: inherit; font-weight: 800; font-size: 1rem; padding: .95rem 1.4rem; border-radius: 999px; color: var(--white); background: linear-gradient(135deg, var(--green), #2E9160); box-shadow: 0 12px 30px rgba(59,170,110,.45); animation: fab-pulse 2.6s ease-in-out infinite; }
+.fab-btn svg { width: 20px; height: 20px; }
+.fab-btn .fab-close-ic, .fab.open .fab-btn .fab-open-ic { display: none; }
+.fab.open .fab-btn .fab-close-ic { display: inline; }
+.fab.open .fab-btn { animation: none; background: var(--navy-dark); box-shadow: 0 12px 30px rgba(18,38,63,.35); }
+@keyframes fab-pulse { 0%, 100% { box-shadow: 0 12px 30px rgba(59,170,110,.45), 0 0 0 0 rgba(59,170,110,.45); } 50% { box-shadow: 0 12px 30px rgba(59,170,110,.45), 0 0 0 12px rgba(59,170,110,0); } }
+.fab-menu { display: grid; gap: .5rem; padding: .6rem; border-radius: 20px; background: rgba(255,255,255,.88); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,.7); box-shadow: 0 18px 50px rgba(18,38,63,.2); transform-origin: bottom right; transform: scale(.85) translateY(10px); opacity: 0; visibility: hidden; transition: transform .22s, opacity .22s, visibility .22s; }
+.fab.open .fab-menu { transform: none; opacity: 1; visibility: visible; }
+.fab-item { display: flex; align-items: center; gap: .75rem; padding: .65rem .9rem .65rem .65rem; border-radius: 14px; min-width: 250px; transition: background .2s; }
+.fab-item:hover { background: rgba(30,58,95,.07); }
+.fab-item strong { display: block; color: var(--navy-dark); font-size: .95rem; }
+.fab-item small { color: var(--muted); font-size: .8rem; }
+.fab-ic { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: var(--white); flex-shrink: 0; }
+.fab-ic svg { width: 20px; height: 20px; }
+.fab-ic.green { background: var(--green); } .fab-ic.gold { background: var(--gold); color: var(--navy-dark); } .fab-ic.tg { background: #229ED9; }
+@media (prefers-reduced-motion: reduce) { .fab-btn { animation: none; } }
+@media (max-width: 560px) {
+  .fab { right: 12px; left: 12px; bottom: 12px; align-items: stretch; }
+  .fab-btn { justify-content: center; padding: 1rem; }
+  .fab-item { min-width: 0; }
+  .footer { padding-bottom: 5.5rem; }
+}

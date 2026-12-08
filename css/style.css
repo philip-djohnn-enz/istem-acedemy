@@ -296,3 +296,33 @@ html[lang="km"] .hero h1 { line-height: 1.35; letter-spacing: 0; }
   .pt-price { font-size: 1.2rem; }
   .price-perks { grid-template-columns: 1fr; }
 }
+
+/* ---------- Flags, olympiad, science, medals ---------- */
+.path h4 .flag { width: 22px; height: 22px; border-radius: 50%; box-shadow: 0 0 0 2px var(--white), 0 2px 6px rgba(18,38,63,.2); }
+.oly-badge { background: var(--green); }
+.sci-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+.sci-card { padding: 1.6rem; display: flex; flex-direction: column; gap: .5rem; transition: transform .25s, box-shadow .25s; }
+.sci-card:hover { transform: translateY(-6px); box-shadow: 0 18px 50px rgba(18,38,63,.14); }
+.sci-card h3 { font-size: 1.15rem; color: var(--navy-dark); }
+.sci-card p { color: var(--muted); font-size: .92rem; }
+.medals { padding: 2.4rem; display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem; align-items: center; overflow: hidden; }
+.medals h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.2; font-weight: 800; color: var(--navy-dark); margin: .4rem 0 .8rem; }
+.medal-copy > p:not(.eyebrow) { color: var(--muted); }
+.medal-steps { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: .9rem 1.2rem; margin-top: 1.4rem; }
+.medal-steps li { display: flex; gap: .7rem; align-items: flex-start; }
+.medal-steps li > span { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: .9rem; background: var(--gold); color: var(--navy-dark); }
+.medal-steps strong { color: var(--navy-dark); font-size: .95rem; }
+.medal-steps p { color: var(--muted); font-size: .85rem; }
+.medal-row { display: flex; justify-content: center; align-items: flex-end; gap: 1rem; padding: 1rem 0; background: radial-gradient(circle at 50% 60%, rgba(242,169,59,.22), transparent 65%); }
+.medal { text-align: center; margin: 0; }
+.medal img { width: 110px; height: auto; filter: drop-shadow(0 12px 18px rgba(18,38,63,.22)); animation: medal-float 5s ease-in-out infinite; }
+.medal figcaption { font-weight: 800; color: var(--navy-dark); margin-top: .4rem; }
+.m-gold img { width: 140px; animation-delay: -1.5s; }
+.m-silver { padding-bottom: 1rem; } .m-bronze { padding-bottom: 1rem; }
+.m-bronze img { animation-delay: -3s; }
+@keyframes medal-float { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-8px) rotate(2deg); } }
+@media (prefers-reduced-motion: reduce) { .medal img { animation: none; } }
+.disclaimer { flex-basis: 100%; font-size: .76rem; line-height: 1.5; }
+@media (max-width: 1080px) { .medals { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .sci-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .medal-steps { grid-template-columns: 1fr; } .medals { padding: 1.6rem; } .medal img { width: 80px; } .m-gold img { width: 104px; } }

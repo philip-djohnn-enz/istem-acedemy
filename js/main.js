@@ -6,11 +6,10 @@ const ACADEMY = {
   name: "iSTEM Academy",
   phone: "+855 71 511 5979",
   telegram: "istemacedemy",            // enrolments arrive in this Telegram chat
-  email: "hello@istem.academy",        // TODO: your email
-  address: "Phnom Penh, Cambodia",     // TODO: street address
-  hours: "Mon–Sun · 08:00–22:00", hoursKm: "ច័ន្ទ–អាទិត្យ · 08:00–22:00",
-  facebook: "https://facebook.com/",   // TODO: Facebook page link
-  tiktok: "https://tiktok.com/",       // TODO: TikTok link
+  email: "",                           // TODO: your real email. Left empty, the email row is hidden
+  hours: "Mon–Sun · 08:00–22:00", hoursKm: "ថ្ងៃច័ន្ទ–ថ្ងៃអាទិត្យ · ម៉ោង ៨:០០–២២:០០",
+  facebook: "",                        // TODO: full Facebook page link. Left empty, the icon is hidden
+  tiktok: "",                          // TODO: full TikTok profile link. Left empty, the icon is hidden
 };
 
 
@@ -34,11 +33,12 @@ function fillContact() {
   $("#phoneLink").textContent = ACADEMY.phone;
   document.querySelectorAll(".footerPhone").forEach(a => { a.href = `tel:${ACADEMY.phone.replace(/\s/g, "")}`; a.textContent = ACADEMY.phone; });
   document.querySelectorAll(".footerTg").forEach(a => { a.href = `https://t.me/${ACADEMY.telegram}`; a.textContent = `@${ACADEMY.telegram}`; });
-  $("#emailLink").href = `mailto:${ACADEMY.email}`;
-  $("#emailLink").textContent = ACADEMY.email;
-  $("#addressText").textContent = ACADEMY.address;
-  $("#fbLink").href = ACADEMY.facebook;
-  $("#ttLink").href = ACADEMY.tiktok;
+  $("#tgSocial").href = `https://t.me/${ACADEMY.telegram}`;
+  if (ACADEMY.email) { $("#emailLink").href = `mailto:${ACADEMY.email}`; $("#emailLink").textContent = ACADEMY.email; }
+  else $("#emailRow").remove();
+  [["#fbLink", ACADEMY.facebook], ["#ttLink", ACADEMY.tiktok]].forEach(([sel, url]) => {
+    if (url) $(sel).href = url; else $(sel).remove();
+  });
 }
 
 /* ---------- Opening hours (English / Khmer) ---------- */

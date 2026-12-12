@@ -352,3 +352,8 @@ html[lang="km"] .hero h1 { line-height: 1.35; letter-spacing: 0; }
   .fab-item { min-width: 0; }
   .footer { padding-bottom: 5.5rem; }
 }
+
+/* Brand name keeps its own case inside uppercase labels */
+.brand-case { text-transform: none; letter-spacing: .5px; }
+/* Medals: HTML order is Gold, Silver, Bronze; the podium shows Silver, Gold, Bronze */
+.m-silver { order: 1; } .m-gold { order: 2; } .m-bronze { order: 3; }

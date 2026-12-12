@@ -1,6 +1,6 @@
 # iSTEM Academy · website
 
-International exam tutoring in Cambodia: GCSE, IGCSE, O Level, AS Level, A Level, IB and AP, plus Math Olympiad training and Science classes from K1 to K12.
+International exam tutoring in Cambodia: GCSE, IGCSE, O Level, AS Level, A Level, IB and AP, plus Math Olympiad training and Science classes from Kindergarten to Grade 12.
 
 Live: https://philip-djohnn-enz.github.io/istem-acedemy/ and https://petit-genie-academy.vercel.app
 
@@ -9,7 +9,7 @@ Double-click `index.html`. No build step and no install needed.
 
 ## Edit your details
 Open `js/main.js` and change the top of the file:
-- `ACADEMY`: phone, Telegram username, email, address, hours, Facebook and TikTok links
+- `ACADEMY`: phone, Telegram username, email, hours, Facebook and TikTok links. The email row and the Facebook/TikTok icons stay hidden until you fill them in.
 
 Khmer translations are in `js/i18n.js`. Please have a native speaker check them.
 
